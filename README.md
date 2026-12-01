@@ -5,8 +5,8 @@ Official code for **ProPolar** (NeurIPS 2026).
 ## Installation
 
 ```bash
-git clone https://github.com/pur3um/progressive_inrs.git
-cd progressive_inrs
+git clone https://github.com/pur3um/progressive-inrs.git
+cd progressive-inrs
 pip install -e .
 ```
 
